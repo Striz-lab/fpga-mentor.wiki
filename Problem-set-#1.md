@@ -97,7 +97,7 @@ _Подсказка: нужные конструкции описаны [зде�
 
 Запустите его и настройте выходную частоту таким образом, чтобы она совпадала с выходной частотой ранее написанного модуля.
 
-![Значение выхода частоты Clocking Wizard меняется тут](https://www.google.com/search?q=aliexpress+%D0%BA%D1%83%D1%80%D1%81+%D0%B4%D0%BE%D0%BB%D0%BB%D0%B0%D1%80%D0%B0&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjeoaf6pdH6AhUEl4sKHXk2DBsQ_AUoA3oECAEQBQ&biw=2560&bih=1321&dpr=1#imgrc=izDpakYWG-o-pM)
+![Значение выхода частоты Clocking Wizard меняется тут](https://user-images.githubusercontent.com/55478231/194722986-d57b8620-08a8-45cc-8fcf-ee9a97c4b475.png)
 
 # Шестнадцатеричный индикатор
 ## Подготовка
