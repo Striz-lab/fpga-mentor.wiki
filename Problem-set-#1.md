@@ -99,6 +99,24 @@ _Подсказка: нужные конструкции описаны [зде�
 
 ![Значение выхода частоты Clocking Wizard меняется тут](https://user-images.githubusercontent.com/55478231/194722986-d57b8620-08a8-45cc-8fcf-ee9a97c4b475.png)
 
+После создания и компиляции модуля, перейдите в папку проекта и пройдите по пути `\project_name\project_name.srcs\sources_1\ip\clk_wiz_1`, найдите там файл `clk_wiz_1.veo` и скопируйте его в содержимое модуля `clk_div_cheats();`. Копируемый материал должен выглядеть как-то так:
+
+    clk_wiz_1 instance_name
+       (
+        // Clock out ports
+        .clk_out1(clk_IP),     // output clk_out1
+        // Status and control signals
+        .reset(reset), // input reset
+        .locked(locked),       // output locked
+       // Clock in ports
+        .clk_in1(clk_100));      // input clk_in1
+ 
+Замените входы и выходы так, чтобы они соответствовали входам и выходам модуля `clk_div_cheats();`         
+
+_Напоминание: не забудьте описать входы и выходы `clk_div_cheats();`_
+
+Добавьте экземпляр этого модуля в симуляцию и запустите её. Сравните выходные сигналы clk_div(); и clk_div_cheats();
+    
 # Шестнадцатеричный индикатор
 ## Подготовка
 ## Задача 1
