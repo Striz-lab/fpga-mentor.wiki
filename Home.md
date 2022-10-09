@@ -5,6 +5,7 @@
 * [asic-world](http://www.asic-world.com/verilog/index.html)
 * [Методичка КФУ](https://kpfu.ru/portal/docs/F2032376552/Verilog_Examples_D.pdf)
 * [Книга по схемотехнике](https://disk.yandex.ru/i/neUn2WQ6H9xKVA)
+* [Скачать часть репозитория архивом можно с помощью этого сайта](https://minhaskamal.github.io/DownGit/#/home)
 
 
 ### Литература
